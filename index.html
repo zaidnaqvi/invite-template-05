@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#25201f"><meta name="description" content="An interactive mosaic invitation to the Nikah of Aarif and Sana."><title>The Mosaic of Duas — Aarif &amp; Sana</title><link rel="stylesheet" href="style.css"><link rel="preload" as="image" href="assets/mosaic.webp"><link rel="preload" as="image" href="assets/glass-gallery.webp"></head>
+<body class="sealed">
+<div class="invitation">
+<audio id="music" src="assets/manqabat-59s.m4a" preload="auto" loop playsinline></audio>
+<section class="cover" id="cover" aria-label="Opening invitation">
+ <div class="cover-copy"><div class="symbol" aria-hidden="true">✳</div><h1>You are<br><em>invited.</em></h1><p>Complete the missing piece.</p></div>
+ <div class="mosaic" id="mosaic">
+  <div class="tile t0"></div><div class="tile t1"></div><div class="tile t2"></div><div class="tile t3"></div>
+  <button class="tile t4 missing" id="open" aria-label="Place the missing mosaic piece and open the invitation"><span class="piece-mark" aria-hidden="true">✦</span><span>Tap here</span></button>
+  <div class="tile t5"></div><div class="tile t6"></div><div class="tile t7"></div><div class="tile t8"></div>
+ </div>
+ <div class="cover-foot" aria-hidden="true"><span></span><span>✧</span><span></span></div>
+</section>
+<main id="main" inert aria-hidden="true">
+ <button id="sound" type="button" class="sound" aria-label="Play background music" aria-pressed="false"><span aria-hidden="true">♫</span><span id="soundLabel">Sound off</span></button>
+ <section class="hero" id="hero">
+  <div class="gallery" role="img" aria-label="Sunlight refracted through jewel-toned geometric stained glass"></div>
+  <div class="hero-panel">
+   <p class="arabic" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+   <p class="eyebrow marriage">We’re getting married</p>
+   <div class="names"><div class="name"><h1>Aarif</h1><p>Son of Mrs. Sample &amp; Mr. Sample</p></div><div class="name-join" aria-hidden="true"><span></span><i>&amp;</i><span></span></div><div class="name"><h2>Sana</h2><p>Daughter of Mrs. Sample &amp; Mr. Sample</p></div></div>
+   <p class="hero-invite">invite you to celebrate their Nikah</p>
+   <a class="scroll" href="#verse">Scroll<span aria-hidden="true"></span></a>
+  </div>
+ </section>
+ <section class="verse" id="verse">
+  <div class="tile-stripe" aria-hidden="true"></div>
+  <div class="verse-inner reveal">
+   <div class="verse-ornament" aria-hidden="true">✦</div>
+   <p class="eyebrow">From the Holy Qur’an</p>
+   <p class="arabic" lang="ar" dir="rtl">وَخَلَقْنَٰكُمْ أَزْوَٰجًا</p>
+   <h2>“And We created<br>you in pairs.”</h2><p class="reference">Surah An-Naba · 78:8</p>
+   <div class="motif-line" aria-hidden="true"><span></span>✳<span></span></div>
+   <p class="arabic small" lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا</p>
+   <blockquote>“And among His signs is that He created for you spouses from among yourselves, so that you may find tranquility in them.”</blockquote><p class="reference">Surah Ar-Rum · 30:21</p>
+  </div>
+ </section>
+ <section class="grace">
+  <div class="grace-art" aria-hidden="true"></div>
+  <div class="grace-text reveal"><p class="eyebrow">A celebration of faith</p><h2>With the grace<br>of <em>Allah.</em></h2>
+  <p>By the grace of Almighty Allah (SWT), and with the blessings of the Holy Ahlul Bayt (A.S.), we invite you to share the joy of our Nikah.</p>
+  <div class="gold-line"></div><p class="eyebrow">With the blessings of</p><h3>Late Grandmother<br>&amp; Late Grandfather</h3><p>Your presence and duas would make our celebration complete.</p></div>
+ </section>
+ <section class="ritual" id="programme">
+  <div class="reveal">
+   <p class="eyebrow">Our celebrations</p><h2>Two moments.<br><em>One blessing.</em></h2>
+   <p class="dial-instruction">Select a date on the sundial.</p>
+   <div class="dial" id="dial">
+    <div class="dial-ring" aria-hidden="true"></div><div class="dial-mosaic" aria-hidden="true"></div><div class="dial-orbit" aria-hidden="true"><span></span><i></i></div>
+    <div class="dial-needle" id="needle" aria-hidden="true"><span></span></div>
+    <div class="dial-center" aria-hidden="true"><span>FEB</span><b>2027</b></div>
+    <button class="dial-date date19" data-event="majlis" type="button" aria-controls="eventDetails" aria-pressed="false"><strong>19</strong><span>Friday</span></button>
+    <button class="dial-date date20" data-event="nikah" type="button" aria-controls="eventDetails" aria-pressed="true"><strong>20</strong><span>Saturday</span></button>
+   </div>
+   <div class="event-index"><span>19 · Majlis</span><span>20 · Nikah</span></div>
+   <div class="event-panel" id="eventDetails" aria-live="polite">
+    <p class="event-kicker" id="eventDate">Saturday, 20 February 2027</p><h3 id="eventTitle">Nikah</h3><p id="eventTime" class="event-time">InshaAllah · 7:00 PM</p>
+    <div class="event-location"><span aria-hidden="true">◇</span><p id="eventVenue">Pearl Banquet, Rajkot</p></div>
+    <div class="event-buttons"><a class="action" id="directions" href="https://www.google.com/maps/search/?api=1&amp;query=Pearl+Banquet+Rajkot" target="_blank" rel="noopener">Directions</a><button class="action" id="calendar" type="button">Add to calendar</button></div>
+   </div>
+  </div>
+ </section>
+ <section class="countdown"><div class="reveal"><p class="eyebrow">Until the Nikah</p><div class="count-grid" role="timer" aria-label="Time until the Nikah"><div><b id="days">00</b><span>Days</span></div><div><b id="hours">00</b><span>Hours</span></div><div><b id="minutes">00</b><span>Minutes</span></div><div><b id="seconds">00</b><span>Seconds</span></div></div></div></section>
+ <section class="families">
+  <div class="family-head reveal"><p class="eyebrow">Together with our families</p><h2>Two families,<br><em>one story.</em></h2></div>
+  <div class="family-totem reveal"><div class="family-row"><div class="family-tile a"><span>A</span></div><div><p class="eyebrow">Groom’s family</p><h3>Mrs. Sample<br>&amp; Mr. Sample</h3></div></div><div class="family-row second"><div class="family-tile s"><span>S</span></div><div><p class="eyebrow">Bride’s family</p><h3>Mrs. Sample<br>&amp; Mr. Sample</h3></div></div></div>
+  <div class="compliments reveal"><p class="eyebrow">Best compliments from</p><p>Late Elder One · Late Elder Two<br>Mr. Uncle One · Mr. Uncle Two<br>Family and relatives</p><p class="arabic" lang="ur" dir="rtl">آپ کی دعاؤں کے طلبگار</p></div>
+ </section>
+ <section class="keepsake">
+  <div class="keepsake-art" aria-hidden="true"></div>
+  <div class="keepsake-inner reveal"><div class="small-star" aria-hidden="true">✳</div><p class="arabic" lang="ar" dir="rtl">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا</p><h2>Aarif <i>&amp;</i> Sana</h2><p>May Allah bless our union with love, mercy and barakah.</p><div class="mini-keep"><div class="mini-mosaic"></div><div><span>THE NIKAH OF</span><strong>Aarif &amp; Sana</strong><small>20 February 2027</small></div></div><button class="action light" type="button" id="saveKeepsake">Save a keepsake</button><button class="text-link" type="button" id="share">Share invitation</button><p id="status" class="sr-only" aria-live="polite"></p></div>
+ </section>
+</main>
+</div>
+<script src="app.js"></script></body></html>
